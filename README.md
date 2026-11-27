@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kartikgupta372/dsa_vault/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/kartikgupta372/dsa_vault/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kartikgupta372/dsa_vault/tree/master/0079-word-search) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kartikgupta372/dsa_vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/kartikgupta372/dsa_vault/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/kartikgupta372/dsa_vault/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikgupta372/dsa_vault/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/kartikgupta372/dsa_vault/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/kartikgupta372/dsa_vault/tree/master/0096-unique-binary-search-trees) |
 | [0115-distinct-subsequences](https://github.com/kartikgupta372/dsa_vault/tree/master/0115-distinct-subsequences) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kartikgupta372/dsa_vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/kartikgupta372/dsa_vault/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/kartikgupta372/dsa_vault/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0213-house-robber-ii) |
