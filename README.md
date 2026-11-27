@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/kartikgupta372/dsa_vault/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0047-permutations-ii) |
+| [0053-maximum-subarray](https://github.com/kartikgupta372/dsa_vault/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/kartikgupta372/dsa_vault/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/kartikgupta372/dsa_vault/tree/master/0075-sort-colors) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/kartikgupta372/dsa_vault/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/kartikgupta372/dsa_vault/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/kartikgupta372/dsa_vault/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/kartikgupta372/dsa_vault/tree/master/0072-edit-distance) |
@@ -645,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/kartikgupta372/dsa_vault/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/kartikgupta372/dsa_vault/tree/master/0053-maximum-subarray) |
 | [0347-top-k-frequent-elements](https://github.com/kartikgupta372/dsa_vault/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
