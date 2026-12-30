@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/kartikgupta372/dsa_vault/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/kartikgupta372/dsa_vault/tree/master/0560-subarray-sum-equals-k) |
+| [0622-design-circular-queue](https://github.com/kartikgupta372/dsa_vault/tree/master/0622-design-circular-queue) |
 | [0713-subarray-product-less-than-k](https://github.com/kartikgupta372/dsa_vault/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/kartikgupta372/dsa_vault/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/kartikgupta372/dsa_vault/tree/master/0739-daily-temperatures) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/kartikgupta372/dsa_vault/tree/master/0239-sliding-window-maximum) |
+| [0622-design-circular-queue](https://github.com/kartikgupta372/dsa_vault/tree/master/0622-design-circular-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kartikgupta372/dsa_vault/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Heap (Priority Queue)
 |  |
@@ -572,11 +574,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/kartikgupta372/dsa_vault/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/kartikgupta372/dsa_vault/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/kartikgupta372/dsa_vault/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0622-design-circular-queue](https://github.com/kartikgupta372/dsa_vault/tree/master/0622-design-circular-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/kartikgupta372/dsa_vault/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2487-remove-nodes-from-linked-list](https://github.com/kartikgupta372/dsa_vault/tree/master/2487-remove-nodes-from-linked-list) |
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/kartikgupta372/dsa_vault/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/kartikgupta372/dsa_vault/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
