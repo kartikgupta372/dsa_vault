@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/kartikgupta372/dsa_vault/tree/master/0622-design-circular-queue) |
 | [0713-subarray-product-less-than-k](https://github.com/kartikgupta372/dsa_vault/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/kartikgupta372/dsa_vault/tree/master/0733-flood-fill) |
+| [0735-asteroid-collision](https://github.com/kartikgupta372/dsa_vault/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kartikgupta372/dsa_vault/tree/master/0739-daily-temperatures) |
 | [0741-cherry-pickup](https://github.com/kartikgupta372/dsa_vault/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/kartikgupta372/dsa_vault/tree/master/0746-min-cost-climbing-stairs) |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/kartikgupta372/dsa_vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0456-132-pattern](https://github.com/kartikgupta372/dsa_vault/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/kartikgupta372/dsa_vault/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kartikgupta372/dsa_vault/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/kartikgupta372/dsa_vault/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/kartikgupta372/dsa_vault/tree/master/0907-sum-of-subarray-minimums) |
@@ -589,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/kartikgupta372/dsa_vault/tree/master/0735-asteroid-collision) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kartikgupta372/dsa_vault/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/kartikgupta372/dsa_vault/tree/master/3498-reverse-degree-of-a-string) |
 ## Combinatorics
