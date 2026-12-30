@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kartikgupta372/dsa_vault/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/kartikgupta372/dsa_vault/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/kartikgupta372/dsa_vault/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kartikgupta372/dsa_vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartikgupta372/dsa_vault/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/kartikgupta372/dsa_vault/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/kartikgupta372/dsa_vault/tree/master/0198-house-robber) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/kartikgupta372/dsa_vault/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kartikgupta372/dsa_vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0456-132-pattern](https://github.com/kartikgupta372/dsa_vault/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/kartikgupta372/dsa_vault/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/kartikgupta372/dsa_vault/tree/master/0739-daily-temperatures) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/kartikgupta372/dsa_vault/tree/master/0007-reverse-integer) |
 | [0062-unique-paths](https://github.com/kartikgupta372/dsa_vault/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/kartikgupta372/dsa_vault/tree/master/0096-unique-binary-search-trees) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kartikgupta372/dsa_vault/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0486-predict-the-winner](https://github.com/kartikgupta372/dsa_vault/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/kartikgupta372/dsa_vault/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/kartikgupta372/dsa_vault/tree/master/0836-rectangle-overlap) |
